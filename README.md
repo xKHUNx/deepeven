@@ -6,6 +6,8 @@ This is the code for the blog post [AI Agents for beginners: isEven() with an ag
 
 > ⚠️ This is a **satirical project** for learning. Please don't use AI for isEven(). `x % 2 == 0` is about 250 million times faster.
 
+![DeepEven in Agent mode: asked "thirty million", it calls text_to_number then is_even and answers True. Asked "Why?", it explains that 30,000,000 ends in a zero. The side panel shows the system prompt and tools it can see.](docs/screenshot.png)
+
 ## Modes
 
 Pick a mode from the dropdown at the top left of the app:
