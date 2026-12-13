@@ -1,0 +1,6 @@
+chainlit==2.11.1
+pydantic==2.13.3
+requests==2.33.1
+word2number==1.1
+mcp==1.27.0
+fastmcp==3.2.4
